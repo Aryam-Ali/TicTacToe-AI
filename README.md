@@ -49,7 +49,6 @@ Alpha-Beta Pruning improves search efficiency by eliminating branches that canno
 
 ---
 
-
 ## Application Screenshots
 
 <div align="center">
@@ -58,21 +57,21 @@ Alpha-Beta Pruning improves search efficiency by eliminating branches that canno
   <tr>
     <td align="center">
       <b>Main Menu</b><br>
-      <img src="HomeScreen.png" width="350">
+      <img src="Screenshots/HomeScreen.png" width="350" alt="Main Menu">
     </td>
     <td align="center">
       <b>Difficulty Selection</b><br>
-      <img src="difficultyMenu.png" width="350">
+      <img src="Screenshots/difficultyMenu.png" width="350" alt="Difficulty Selection">
     </td>
   </tr>
   <tr>
     <td align="center">
       <b>Human vs. Human</b><br>
-      <img src="humanVsHuman.png" width="350">
+      <img src="Screenshots/humanVsHuman.png" width="350" alt="Human vs. Human">
     </td>
     <td align="center">
       <b>Human vs. AI</b><br>
-      <img src="humanVsAi.png" width="350">
+      <img src="Screenshots/humanVsAi.png" width="350" alt="Human vs. AI">
     </td>
   </tr>
 </table>
