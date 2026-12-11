@@ -105,14 +105,19 @@ Alpha-Beta Pruning improves search efficiency by eliminating branches that canno
 
 ---
 
-## How to Run
 
-1. Download or clone the repository.
-2. Open the project in Eclipse or another Java IDE.
-3. Ensure all Java files and the flower icon are included in the source folder.
-4. Run `Main.java`.
-5. Select your preferred game mode and start playing.
+## Download & Play
 
+[![Download Game](https://img.shields.io/badge/Download_Game-v1.0.0-F4B8C5?style=for-the-badge)](../../releases/latest)
+
+1. Download `TicTacToe-AI.jar` from the latest release.
+2. Ensure you have a compatible Java runtime installed.
+3. Open a terminal in the download folder and run:
+
+```bash
+java -jar TicTacToe-AI.jar
+```
+No IDE or source code compilation is required.
 ---
 
 ## Project Purpose
